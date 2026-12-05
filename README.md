@@ -13,14 +13,11 @@ Handling missing values and outliers in a student performance dataset, and measu
 
 ## 2. Files
 
-| File | Description |
-|---|---|
-| `student_performance_dirty.csv` | Input data: 81 rows, 10 columns, with missing values, outliers, a duplicate row and inconsistent labels |
-| `preprocessing.py` | Python program that runs the whole experiment |
-| `student_performance_clean.csv` | Output: cleaned dataset (pipeline P5) |
-| `comparison_table.csv` | Statistics for all seven pipelines |
-| `fig_boxplots.png`, `fig_hist.png`, `fig_r2.png` | Figures produced by the program |
-| `Data_Preprocessing_Report.docx` | Full lab report (aim, apparatus, theory, methodology, program, observation, result) |
+ `student_performance_dirty.csv` - Input data: 81 rows, 10 columns, with missing values, outliers, a duplicate row and inconsistent labels 
+ `preprocessing.py` - Python program that runs the whole experiment 
+ `student_performance_clean.csv`- Output: cleaned dataset (pipeline P5) 
+ `comparison_table.csv` - Statistics for all seven pipelines
+ `fig_boxplots.png`, `fig_hist.png`, `fig_r2.png`- Figures produced by the program  `Data_Preprocessing_Report.docx`  Full lab report (aim, apparatus, theory, methodology, program, observation, result) 
 
 ## 3. How to run
 
